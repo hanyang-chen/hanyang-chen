@@ -1,7 +1,7 @@
 <h2>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/desert-night.png">
-    <img align="right" width="25%" alt="" src="./assets/desert-day.png">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/desert-night.svg">
+    <img align="right" width="25%" height="33" alt="" src="./assets/desert-day.svg">
   </picture>
   Hi, I’m Hanyang
 </h2>
