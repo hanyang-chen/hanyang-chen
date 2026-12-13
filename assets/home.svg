@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="16" viewBox="0 0 20 16" fill="#43678b" shape-rendering="crispEdges">
+  <title>Homepage</title>
+  <style>@media (prefers-color-scheme: dark) { svg { fill: #a4c8ed; } }</style>
+  <path fill-rule="evenodd" d="M7 1h2v1h1v1h1v1h1V2h2v4h1v1h1v2h-2v6H9v-5H7v5H2V9H0V7h1V6h1V5h1V4h1V3h1V2h2z"/>
+</svg>

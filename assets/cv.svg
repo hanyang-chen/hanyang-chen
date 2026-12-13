@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="16" viewBox="0 0 20 16" fill="#43678b" shape-rendering="crispEdges">
+  <title>CV</title>
+  <style>@media (prefers-color-scheme: dark) { svg { fill: #a4c8ed; } }</style>
+  <path fill-rule="evenodd" d="M2 0h8v1h1v1h1v1h1v1h1v12H2zM4 2v12h8V6H8V2zm6 1v1h1V3zM5 8h6v2H5zm0 3h4v1H5z"/>
+</svg>
